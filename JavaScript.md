@@ -1,60 +1,146 @@
 # JavaScript
 
 ## Table of Content
-
-01. Introduction  
-    a. Summary  
-    b. Getting started  
-    c. Road map  
-02. Objectives
+01. [Introduction](#01-introduction) 
+    - History 
+    - Getting started 
+    - Road map
+02. [Objectives](#02-Objectives) 
     - a. Know
     - b. Understand
     - c. Do
     - d. Certification
-03. Requirements
+03. [Requirements](#03-Requirements) 
     - a. Prerequisites
+        * a. HTML
+        * b. CSS 
     - b. Tools
-05. Syntax & Grammar
+        * a. Text Editor
+        * b. Browser
+        * c. Developer Tools
+04. [Syntax & Grammar](#04-Syntax-Grammar) 
     - a. Anatomy
-    - b. Style guide
-    - c. Comment
-06. Variable & Constant
+    - b. Comment
+    - c. Debugging
+    - c. Style guide
+05. [Introduction](#05-Variable-Constant) 
     - a. Declare
     - b. Scope
-07. Data Types
+06. [Introduction](#06-Data-Types) 
     - a. Primitive 
     - b. Non Primitive  
-        i. Array  
-        ii. List
+        - i. Array  
+        - ii. List
     - c. Conversion
-08. Operator
+07. [Operator](#07-Operator) 
     - a. Arithmetic
     - b. Comparisons
     - c. Logical
-09. Conditional
+08. [Conditional](#08-Conditional) 
     - a. if
     - b. if else
     - c. if else if
     - d. switch
-10. Loop
+09. [Loop](#09-Loop) 
     - a. while
     - b. do while
     - c. for
     - d. foreach
     - e. map
-11. Function
-  a. while
-  b. do while
-12. Debuging
-13. OOP
+10. [Function](#10-Function) 
+    - a. while
+    - b. do while
+11. [OOP](#11-OOP) 
     - a. Class
     - b. Object
-14. Readability
-15. Functionality
-16. Performance
-17. Security
-18. Accessibility
-19. Framework
-20. Project
-21. Certification
-22. References
+12. [Framework](#12-Framework) 
+13. [Better-Coder](#1-Better-Coder) 
+    - Readability
+    - Functionality
+    - Appearance
+    - Performance
+    - Security
+    - Accessibility
+14. [Project](#14-Project) 
+15. [Certification](#15-Certification) 
+16. [References](#16-References) 
+
+----
+
+## 01. Introduction
+[^ top](#table-of-content)
+
+----
+
+## 02. Objectives
+[^ top](#table-of-content)
+
+----
+
+## 03. Requirements
+[^ top](#table-of-content)
+
+----
+
+## 05. Syntax & Grammar
+[^ top](#table-of-content)
+
+----
+
+## 06. Variable & Constant
+[^ top](#table-of-content)
+
+----
+
+## 07. Data Types
+[^ top](#table-of-content)
+
+----
+
+## 08. Operator
+[^ top](#table-of-content)
+
+----
+
+## 09. Conditional
+[^ top](#table-of-content)
+
+----
+
+## 10. Loop
+[^ top](#table-of-content)
+
+----
+
+## 11. Function
+[^ top](#table-of-content)
+
+----
+
+## 12. OOP
+[^ top](#table-of-content)
+
+----
+
+## 13. Framework
+[^ top](#table-of-content)
+
+----
+
+## 14. Better Coder
+[^ top](#table-of-content)
+
+----
+
+## 15. Project
+[^ top](#table-of-content)
+
+----
+
+## 16. Certification
+[^ top](#table-of-content)
+
+----
+
+## 17. References
+[^ top](#table-of-content)

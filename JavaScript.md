@@ -151,7 +151,17 @@ in 1995
           |-- index.html
           |-- javascript.js
       ```
-    - 2\. 
+    - 2\. Connect
+      ```javascript
+      <html>
+        <head>
+            <title>Latihan JavaScript</title>
+        </head>
+        <body>
+            
+        </body>
+      </html>
+      ```
   - ### 3\. Debugging
 
 [^ top](#Getting-Started)
@@ -217,10 +227,9 @@ in 1995
     ```javascript
     let count = 0;
 
-    if (count !== 0) {
-      count = 
+    if (count != 0) {
+      count = 10; 
     }
-    prne hadateanya Mas Ucu, tiap hari minggu
 
     print(count);
     ```
@@ -334,10 +343,10 @@ in 1995
   - ### 4\. Logical
     ```javascript
     // OR
-      alert( true || true );   // true
-      alert( false || true );  // true
-      alert( true || false );  // true
-      alert( false || false ); // false
+    alert( true || true );   // true
+    alert( false || true );  // true
+    alert( true || false );  // true
+    alert( false || false ); // false
 
     // AND
     let hour = 12;
@@ -346,7 +355,10 @@ in 1995
     if (hour == 12 && minute == 30) {
       alert( 'The time is 12:30' );
     }
-      
+
+    // NOT
+    alert( !true ); // false
+    alert( !0 ); // true
     ```
 
 [^ top](#table-of-content)
@@ -502,4 +514,5 @@ in 1995
       - 1\. [CodePen - JavaScript](https://codepen.io/tag/javascript/)
       - 2\. [Google - Codelabs](https://codelabs.developers.google.com/)
   
+
 [^ top](#table-of-content)

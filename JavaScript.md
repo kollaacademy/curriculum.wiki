@@ -172,7 +172,7 @@ in 1995
 ## 05. Syntax and Grammar
   - ### 1\. Statements
     ```javascript
-    let name = nama;=
+    let name = nama;
     ```
   - ### 2\. Keywords
   - ### 3\. Semicolon
@@ -192,7 +192,7 @@ in 1995
     These are multi lines comment
     These are multi lines comment
     */
-    let 6.name = nama;
+    let name = nama;
 
     /* 
     Comment can help us to deactivate the code
@@ -365,12 +365,17 @@ in 1995
 ## 09. Conditional
   - ### 1\. if
     ```javascript
-    /* Test */
-    let = name;
-    let = email;
-
-    if (name !== nama) {
-      console.log("Correct");
+    if (year == 2015) {
+      alert( "That's correct!" );
+      alert( "You're so smart!" );
+    }
+    ```
+    ### 2\. if else
+    ```javascript
+    if (year == 2015) {
+      alert( 'You guessed it right!' );
+    } else {
+      alert( 'How can you be so wrong?' ); // any value except 2015
     }
     ```
   - ### 2\. if else

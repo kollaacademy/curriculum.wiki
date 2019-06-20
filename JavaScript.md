@@ -23,8 +23,9 @@
     - 2\. Semicolons
     - 3\. Comments
 06. [Variable and Constant](#06-Variable-and-Constant) 
-    - 1\. Declare
-    - 2\. Scope
+    - 1\. Declaration
+    - 2\. Assignment
+    - 3\. Scope
 07. [Data Types](#07-Data-Types) 
     - 1\. Number 
     - 2\. String
@@ -136,8 +137,12 @@ in 1995
       ```
     - 3\. Type these codes inside the file:
       ```javascript
-        /* Test */
-        
+        let hour = 12;
+        let minute = 30;
+
+        if (hour == 12 && minute == 30) {
+          alert( 'The time is 12:30' );
+        }  
       ```
   - ### 2\. HTML Integration
     - 1\. Create file `index.html` inside the folder
@@ -146,6 +151,7 @@ in 1995
           |-- index.html
           |-- javascript.js
       ```
+    - 2\. 
   - ### 3\. Debugging
 
 [^ top](#Getting-Started)
@@ -163,8 +169,7 @@ in 1995
     }
     ```
   - ### 2\. Keywords
-    - 1\. 
-  - ### 2\. Semicolon
+  - ### 3\. Semicolon
     ```javascript
     // With semicolon
     let name = nama
@@ -172,7 +177,7 @@ in 1995
     // Without semicolon work as well
     let name = nama;
     ```
-  - ### 3\. Comment
+  - ### 4\. Comment
     ```javascript
     // This is one line comment
     let name = nama;
@@ -181,7 +186,7 @@ in 1995
     These are multi lines comment
     These are multi lines comment
     */
-    let name = nama;
+    let 6.name = nama;
 
     /* 
     Comment can help us to deactivate the code
@@ -215,6 +220,7 @@ in 1995
     if (count !== 0) {
       count = 
     }
+    prne hadateanya Mas Ucu, tiap hari minggu
 
     print(count);
     ```
@@ -327,7 +333,20 @@ in 1995
 
   - ### 4\. Logical
     ```javascript
+    // OR
+      alert( true || true );   // true
+      alert( false || true );  // true
+      alert( true || false );  // true
+      alert( false || false ); // false
 
+    // AND
+    let hour = 12;
+    let minute = 30;
+
+    if (hour == 12 && minute == 30) {
+      alert( 'The time is 12:30' );
+    }
+      
     ```
 
 [^ top](#table-of-content)
@@ -354,13 +373,12 @@ in 1995
     }
 
     ```
-  - ### 4\. Ternary
+  - ### 3\. Ternary
     ```javascript
     var voteable = (age < 18) ? "Too young":"Old enough";
     ```
-  - ### 3\. if else if
+  - ### 4\. if else if
     ```javascript
-    /* Test */
     let = name;
     let = email;
 
@@ -370,13 +388,7 @@ in 1995
     ```
   - ### 4\. switch
     ```javascript
-    /* Test */
-    let = name;
-    let = email; 
-
-    if (name !== nama) {
-      console.log("Correct");
-    }
+      
     ```
 
 [^ top](#table-of-content)
@@ -405,6 +417,9 @@ in 1995
     for (let i = 0; i < 3; i++) { // shows 0, then 1, then 2
       alert(i);
     }
+    ```
+  - ### 4\. Foreach
+  - ### 5\. Map
     ```
 
 [^ top](#table-of-content)
@@ -487,5 +502,4 @@ in 1995
       - 1\. [CodePen - JavaScript](https://codepen.io/tag/javascript/)
       - 2\. [Google - Codelabs](https://codelabs.developers.google.com/)
   
-
 [^ top](#table-of-content)

@@ -64,7 +64,7 @@
 ----
 
 ## 02. Objectives
-  - 1\. Know
+  - ### 1\. Know
   - 2\. Understand
   - 3\. Do
   - 4\. [Certification](#Certification)
@@ -114,6 +114,9 @@
 ----
 
 ## 11. OOP
+  - ### 1\. Class
+  - ### 2\. Object
+  
 [^ top](#table-of-content)
 
 ----
@@ -129,14 +132,21 @@
 ----
 
 ## 14. References
-  - 1\. Documentation
+  - ### 1\. Documentation
       - 1\. [Mozilla - JavaScript](https://developer.mozilla.org/bm/docs/Web/JavaScript)
       - 2\. [Google - Codelabs](https://codelabs.developers.google.com/)
-  - 2\. Style Guide
+  - ### 2\. Style Guide
       - 1\. [AirBnb - JavaScript Style Guide](https://github.com/airbnb/javascript)
-  - 3\. Playground
+      - 2\. [Google - JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)
+      - 3\. [Idiomatic - JavaScript Style Guide](https://github.com/rwaldron/idiomatic.js)
+      - 4\. [Standard - JavaScript Style Guide](https://standardjs.com/)
+      - 5\. [TheRightWay - JavaScipt The Right Way](http://jstherightway.org/)
+  - ### 3\. Ebooks
+    - 1\. active
+    - 2\. 
+  - ### 4\. Playground
       - 1\. [Google - Codelabs](https://codelabs.developers.google.com/)
-  - 4\. Framework
+  - ### 5\. Framework
       - 1\. [Twitter - Bootstrap](https://getbootstrap.com/)
       - 2\. [Zurb - Foundation](http://foundation.zurb.com/)
       - 3\. [Google - Material Design Lite](https://getmdl.io/)

@@ -18,15 +18,23 @@
     - 2\. Integrate inside HTML 
     - 3\. Commenting
     - 4\. Debugging
-05. [Syntax and Grammar](#05-Syntax-and-Grammar) 
-    - 1\. Anatomy
+05. [Syntax and Grammar](#05-Syntax-and-Grammar)
+    - 1\. Statements
+    - 2\. Semicolons
+    - 3\. Comments
 06. [Variable and Constant](#06-Variable-and-Constant) 
     - 1\. Declare
     - 2\. Scope
 07. [Data Types](#07-Data-Types) 
-    - 1\. Primitive 
-    - 2\. Non Primitive
-    - 3\. Conversion
+    - 1\. Number 
+    - 2\. String
+    - 3\. Boolean
+    - 4\. Null
+    - 5\. Undefined
+    - 6\. Object
+    - 7\. Symbol
+    - 8\. Typeof
+    - 9\. Conversion
 08. [Operators](#08-Operators) 
     - 1\. Arithmetic
     - 2\. Comparisons
@@ -35,7 +43,8 @@
     - 1\. if
     - 2\. if else
     - 3\. if else if
-    - 4\. switch
+    - 4\. ternary
+    - 5\. switch
 10. [Loops](#10-Loops) 
     - 1\. while
     - 2\. do while
@@ -50,17 +59,31 @@
     - 2\. Object
 13. [Projects](#13-Projects) 
 14. [Courses and Certifications](#14-courses-and-certifications) 
-15. [References](#15-References) 
+    - 1\. Free
+    - 2\. Freemium (Free and Paid)
+    - 3\. Paid
+15. [Road Map](#15-Road-Map) 
+16. [References](#16-References) 
+    - 1\. Documentations
+    - 2\. Style Guides
+    - 3\. Ebooks
+    - 4\. Playground
 
 ----
 
 ## 01. Introduction
-  - ### 1\. Summary
-      - 1\. Full integration with HTML/CSS
-      - 2\. Light and Fast
-      - 3\. Cross Platform
-      - 4\. Fullstack: Front-end and Back-end
-  - ### 2\. Survey
+  - ### 1\. History
+    - 1\. Beginnings at Netscape
+in 1995
+    - 2\. First time called LiveScript
+    - 3\. A high-level programming language
+    - 4\. Very different from Java
+  - ### 2\. Summary
+    - 1\. Full integration with HTML/CSS
+    - 2\. Light and Fast
+    - 3\. Cross Platform
+    - 4\. Fullstack: Front-end and Back-end
+  - ### 3\. Survey
       - 1\. [IEEE - The Top Programming Languages 2018](https://spectrum.ieee.org/ns/IEEE_TPL_2018/index/2018/1/1/1/1/1/50/1/50/1/50/1/30/1/30/1/30/1/20/1/20/1/5/1/5/1/20/1/100/)
       - 2\. [Tiobe Index - June 2019](https://www.tiobe.com/tiobe-index/)
       - 3\. [StackOverFlow - Survey 2019](https://insights.stackoverflow.com/survey/2019)
@@ -70,10 +93,10 @@
 ----
 
 ## 02. Objectives
-  - 1\. Know JavaScript
-  - 2\. Understand JavaScript
-  - 3\. Do JavaScript
-  - 4\. [Certification  JavaScript](#Certification)
+  - 1\. **Know** JavaScript
+  - 2\. **Understand** JavaScript
+  - 3\. **Do** JavaScript
+  - 4\. [**Certification  JavaScript**](#Certification)
 
 [^ top](#table-of-content)
 
@@ -105,14 +128,24 @@
 
 ## 04. Getting Started
   - ### 1\. JavaScript File
-    - 1\. Create folder ```javascript/```
-    - 2\. Create file ```javascript.js```
-    - 3\. Type these codes inside the file:
+    - 1\. Create folder `latihan`
+    - 2\. Create file `script.js` inside the folder  
       ```
+      |-- latihan
+          |-- script.js
+      ```
+    - 3\. Type these codes inside the file:
+      ```javascript
         /* Test */
         
       ```
   - ### 2\. HTML Integration
+    - 1\. Create file `index.html` inside the folder
+      ```
+      |-- latihan  
+          |-- index.html
+          |-- javascript.js
+      ```
   - ### 3\. Debugging
 
 [^ top](#Getting-Started)
@@ -129,6 +162,8 @@
       return hasil;
     }
     ```
+  - ### 2\. Keywords
+    - 1\. 
   - ### 2\. Semicolon
     ```javascript
     // With semicolon
@@ -199,10 +234,8 @@
     ```
   - ### 2\. String
     ```javascript
-    // A string is surrounded by single quotes
+    // A string is surrounded by single or double quotes
     let name = 'Vin Diesel';
-
-    // A string is surrounded by double quotes
     let alias = "Mat Solar";
     ```
   - ### 3\. Boolean
@@ -224,12 +257,58 @@
     typeof(true)      // "boolean"
     typeof("true")    // "string"
     ```
+  - ### 9\. Conversions
+    ```javascript
+    let angka = 1;
+    console.log(typeof angka);  // "number"
+
+    let angka = String(angka);  // to string
+    console.log(typeof angka);  // "string"
+
+    let angka = Boolean(angka); // to number
+    console.log(typeof angka);  // "boolean"
+    ```
+
 [^ top](#table-of-content)
 
 ----
 
 ## 08. Operators
-  - 
+  - ### 1\. Arithmetics
+    ```javascript
+    // Addition
+    let x = 5;
+    let y = 2;
+    let z = x + y;
+
+    // Subtracting
+    var x = 5;
+    var y = 2;
+    var z = x - y;
+
+    // Multiflying
+    let x = 5;
+    let y = 10;
+    let z = x * y;
+
+    //  Divisionn
+    let x = 5;
+    let y = 10;
+    let z = x / y;
+
+    // Modulus
+    var x = 5;
+    var y = 10;
+    var z = x % y;
+    ```
+  - ### 2\. Comparison
+    
+  - ### 3\. Arithmetics
+
+  - ### 4\. Logical
+    ```javascript
+
+    ```
 
 [^ top](#table-of-content)
 
@@ -270,7 +349,7 @@
     ```javascript
     /* Test */
     let = name;
-    let = email;
+    let = email; 
 
     if (name !== nama) {
       console.log("Correct");
@@ -282,6 +361,12 @@
 ----
 
 ## 10. Loops
+  - ### 1\. While
+  - ### 2\. Do While
+  - ### 3\. For
+  - ### 4\. Foreach
+  - ### 5\. Map
+
 [^ top](#table-of-content)
 
 ----
@@ -325,7 +410,25 @@
 
 ----
 
-## 15. References
+## 15. Road Map
+  - 1\. [Vanilla JS](http://vanilla-js.com/)
+  - 2\. [jQuery](https://jquery.com/) or [Sizzle JS](https://sizzlejs.com/) (optional)
+  - 3\. [AJAX](https://developer.mozilla.org/en-US/docs/Web/Guide/AJAX)
+  - 4\. [Node JS](https://nodejs.org/en/)
+  - 5\. [Facebook - React JS](https://reactjs.org/) or [Preact](https://preactjs.com/)
+  - 6\. [Facebook - React Native](https://facebook.github.io/react-native/)
+  - 7\. [Vue JS](https://vuejs.org/)
+  - 8\. [Google - Angular](https://angular.io/)
+  - 9\. [Native Script](https://www.nativescript.org/)
+  - 10\. [Google - Polymer](https://www.polymer-project.org/) (optional)
+  - 11\. [Google - Dart](https://dart.dev/)
+  - 12\. [Google - Flutter](https://flutter.dev/)
+
+[^ top](#table-of-content)
+
+----
+
+## 16. References
   - ### 1\. Documentations
       - 1\. [DevDocs - JavaScript](https://devdocs.io/javascript/)
       - 2\. [Mozilla - JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -343,17 +446,6 @@
   - ### 4\. Playground
       - 1\. [CodePen - JavaScript](https://codepen.io/tag/javascript/)
       - 2\. [Google - Codelabs](https://codelabs.developers.google.com/)
-  - ### 5\. Road Map
-      - 1\. [Vanilla JS](http://vanilla-js.com/)
-      - 2\. [jQuery](https://jquery.com/) or [Sizzle JS](https://sizzlejs.com/) (optional)
-      - 3\. [Node JS](https://nodejs.org/en/)
-      - 4\. [Facebook - React JS](https://reactjs.org/) or [Preact](https://preactjs.com/)
-      - 5\. [Facebook - React Native](https://facebook.github.io/react-native/)
-      - 6\. [Vue JS](https://vuejs.org/)
-      - 7\. [Google - Angular](https://angular.io/)
-      - 8\. [Native Script](https://www.nativescript.org/)
-      - 9\. [Google - Polymer](https://www.polymer-project.org/) (optional)
-      - 10\. [Google - Dart](https://dart.dev/)
-      - 11\. [Google - Flutter](https://flutter.dev/)
+  
 
 [^ top](#table-of-content)

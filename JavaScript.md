@@ -2,23 +2,20 @@
 
 ## Table of Content
 01. [Introduction](#01-Introduction) 
-    - 1\. History 
-    - 2\. Getting started 
-    - 3\. Road map
+    - 1\. History
+    - 2\. Road map
 02. [Objectives](#02-Objectives) 
-    - a. Know
-    - b. Understand
-    - c. Do
-    - d. Certification
+    - 1\. Know
+    - 2\. Understand
+    - 3\. Do
+    - 4\. Certification
 03. [Requirements](#03-Requirements) 
-    - a. Prerequisites
-        * a. HTML
-        * b. CSS 
-    - b. Tools
-        * a. Text Editor
-        * b. Browser
-        * c. Developer Tools
-04. [Syntax and Grammar](#04-Syntax-and-Grammar) 
+    - 1\. Prerequisites
+    - 2\. Tools
+04. [Getting started](#04-Getting-Started)
+    - 1\. Create JavaScript File
+    - 2\. Live 
+05. [Syntax and Grammar](#05-Syntax-and-Grammar) 
     - a. Anatomy
     - b. Comment
     - c. Debugging
@@ -185,8 +182,16 @@
       - 1\. [CodePen - JavaScript](https://codepen.io/tag/javascript/)
       - 2\. [Google - Codelabs](https://codelabs.developers.google.com/)
   - ### 5\. Frameworks
-      - 1\. [Twitter - Bootstrap](https://getbootstrap.com/)
-      - 2\. [Zurb - Foundation](http://foundation.zurb.com/)
-      - 3\. [Google - Material Design Lite](https://getmdl.io/)
+      - 1\. [jQuery]()
+      - 2\. [Google - Angular](https://angular.io/)
+      - 3\. [Facebook - React JS](https://reactjs.org/)
+      - 4\. [Vue JS](https://vuejs.org/)
+      - 5\. [Google - Polymer](https://www.polymer-project.org/)
+  - ### 6\. Runtime
+      - 1\. [Node JS](https://nodejs.org/)
+  - ### 7\. Survey
+      - 1\. [IEEE - The Top Programming Languages 2018](https://spectrum.ieee.org/ns/IEEE_TPL_2018/index/2018/1/1/1/1/1/50/1/50/1/50/1/30/1/30/1/30/1/20/1/20/1/5/1/5/1/20/1/100/)
+      - 2\. [Tiobe Index - June 2019](https://www.tiobe.com/tiobe-index/)
+      - 3\. [StackOverFlow - Survey 2019](https://insights.stackoverflow.com/survey/2019)
 
 [^ top](#table-of-content)

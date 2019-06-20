@@ -226,10 +226,8 @@ in 1995
 ## 07. Data Types
   - ### 1\. Number
     ```javascript
-    // The number type represents integer
+    // The number type represents integer and floating numbers
     let age = 24;
-
-    // The number type represents floating numbers
     let temperature = 28.5;
     ```
   - ### 2\. String
@@ -239,11 +237,33 @@ in 1995
     let alias = "Mat Solar";
     ```
   - ### 3\. Boolean
+    ```javascript 
+    let logout = false;
+    let login = true;
+    ```
   - ### 4\. Null
+    ```javascript
+    let isi = null; 
+    ```
   - ### 5\. Undefined
+    ```javascript
+    let motor;
+    ```
   - ### 6\. Object
+    ```javascript
+      var person = {
+        firstName: "John",
+        lastName: "Doe",
+        age: 50,
+        eyeColor: "blue"
+      };
+    ```
   - ### 7\. Symbol
-  - ### 8\. Typeof
+  - ### 8\. Array
+    ```javascript
+    var program = ["Python", "JavaScript"];
+    ```
+  - ### 9\. Typeof
     ```javascript
     // typeof supports without parentheses
     typeof undefined // "undefined"
@@ -297,9 +317,9 @@ in 1995
     let z = x / y;
 
     // Modulus
-    var x = 5;
-    var y = 10;
-    var z = x % y;
+    let x = 50;
+    let y = 10;
+    let z = x % y;
     ```
   - ### 2\. Comparison
     
@@ -327,13 +347,16 @@ in 1995
     ```
   - ### 2\. if else
     ```javascript
-    /* Test */
-    let = name;
-    let = email;
-
-    if (name !== nama) {
-      console.log("Correct");
+    if (hour < 18) {
+      greeting = "Good day";
+    } else {
+      greeting = "Good evening";
     }
+
+    ```
+  - ### 4\. Ternary
+    ```javascript
+    var voteable = (age < 18) ? "Too young":"Old enough";
     ```
   - ### 3\. if else if
     ```javascript
@@ -362,10 +385,27 @@ in 1995
 
 ## 10. Loops
   - ### 1\. While
+    ```javascript
+    let i = 0;
+    while (i < 3) { // shows 0, then 1, then 2
+      alert( i );
+      i++;
+    }
+    ```
   - ### 2\. Do While
+    ```javascript
+    let i = 0;
+    do {
+      alert( i );
+      i++;
+    } while (i < 3);
+    ```
   - ### 3\. For
-  - ### 4\. Foreach
-  - ### 5\. Map
+    ```javascript
+    for (let i = 0; i < 3; i++) { // shows 0, then 1, then 2
+      alert(i);
+    }
+    ```
 
 [^ top](#table-of-content)
 
@@ -399,7 +439,7 @@ in 1995
     - 2\. [Code Academy - JavaScript](https://www.codecademy.com/catalog/language/javascript)
     - 3\. [Coursera - JavaScript](https://www.coursera.org/courses?query=javascript&)
     - 3\. [edX - JavaScript](https://www.edx.org/course?search_query=javascript)
-    - 4\. [Udacity - JavaScript](https://www.udacity.com/courses/all?keyword=javascript)
+    - 4\. [Udacity - JavaScript](https://www.udacity.com/courses/all?loficalord=javascript)
     - 5\. [Udemy - JavaScript](https://www.udemy.com/courses/search/?src=ukw&q=javascript)
 
   - ### 3\. Paid

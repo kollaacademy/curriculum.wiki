@@ -31,7 +31,7 @@
         - i. Array  
         - ii. List
     - c. Conversion
-07. [Operator](#07-Operator) 
+07. [Operators](#07-Operators) 
     - a. Arithmetic
     - b. Comparisons
     - c. Logical
@@ -40,20 +40,20 @@
     - b. if else
     - c. if else if
     - d. switch
-09. [Loop](#09-Loop) 
+09. [Loops](#09-Loops) 
     - a. while
     - b. do while
     - c. for
     - d. foreach
     - e. map
-10. [Function](#10-Function) 
+10. [Functions](#10-Functions) 
     - a. Function
     - b. Arrow Function
 11. [OOP](#11-OOP) 
     - a. Class
     - b. Object
-12. [Project](#12-Project) 
-13. [Certification](#13-Certification) 
+12. [Projects](#12-Projects) 
+13. [Certifications](#13-Certifications) 
 14. [References](#14-References) 
 
 ----
@@ -64,7 +64,7 @@
 ----
 
 ## 02. Objectives
-  - ### 1\. Know
+  - 1\. Know
   - 2\. Understand
   - 3\. Do
   - 4\. [Certification](#Certification)
@@ -74,16 +74,16 @@
 ----
 
 ## 03. Requirements
-  - ### 1\. Browser
+  - ### 1\. Browsers
     - 1\. [Google - Chrome](https://www.google.com/chrome/)
     - 2\. [Mozilla - Firefox](https://www.google.com/chrome/)
     - 3\. [Opera](https://www.opera.com/)
-  - ### 2\. Text Editor
+  - ### 2\. Text Editors
     - 1\. [GitHub - Atom](https://atom.io/)
     - 2\. [Adobe - Brackets](http://brackets.io/)
     - 3\. [Sublime Text](https://www.sublimetext.com/)
     - 4\. [Microsoft - Visual Studio Code](https://code.visualstudio.com/)
-  - ### 3\. Text Editor Online
+  - ### 3\. Text Editors Online
     - 1\. [Coder](https://coder.com/)
 
 [^ top](#table-of-content)
@@ -105,7 +105,7 @@
 
 ----
 
-## 07. Operator
+## 07. Operators
 [^ top](#table-of-content)
 
 ----
@@ -115,12 +115,12 @@
 
 ----
 
-## 09. Loop
+## 09. Loops
 [^ top](#table-of-content)
 
 ----
 
-## 10. Function
+## 10. Functions
 [^ top](#table-of-content)
 
 ----
@@ -133,12 +133,12 @@
 
 ----
 
-## 12. Project
+## 12. Projects
 [^ top](#table-of-content)
 
 ----
 
-## 13. Course and Certification
+## 13. Courses and Certifications
   - ### 1\. Free
       - 1\. [FreeCodeCamp](https://www.freecodecamp.org/)
       - 2\. [SoloLearn - JavaScript](https://www.sololearn.com/Course/JavaScript/)
@@ -159,22 +159,22 @@
 ----
 
 ## 14. References
-  - ### 1\. Documentation
+  - ### 1\. Documentations
       - 1\. [Mozilla - JavaScript](https://developer.mozilla.org/bm/docs/Web/JavaScript)
       - 2\. [Google - Codelabs](https://codelabs.developers.google.com/)
-  - ### 2\. Style Guide
+  - ### 2\. Style Guides
       - 1\. [AirBnb - JavaScript Style Guide](https://github.com/airbnb/javascript)
       - 2\. [Google - JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)
       - 3\. [Idiomatic - JavaScript Style Guide](https://github.com/rwaldron/idiomatic.js)
       - 4\. [Standard - JavaScript Style Guide](https://standardjs.com/)
       - 5\. [TheRightWay - JavaScipt The Right Way](http://jstherightway.org/)
   - ### 3\. Ebooks
-    - 1\. active
-    - 2\. 
+    - 1\. [JS Books](https://jsbooks.revolunet.com/)
+    - 2\. [PacktPub](https://www.packtpub.com/free-learning)
   - ### 4\. Playground
       - 1\. [CodePen - JavaScript](https://codepen.io/tag/javascript/)
       - 2\. [Google - Codelabs](https://codelabs.developers.google.com/)
-  - ### 5\. Framework
+  - ### 5\. Frameworks
       - 1\. [Twitter - Bootstrap](https://getbootstrap.com/)
       - 2\. [Zurb - Foundation](http://foundation.zurb.com/)
       - 3\. [Google - Material Design Lite](https://getmdl.io/)

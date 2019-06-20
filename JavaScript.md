@@ -192,9 +192,9 @@
       - 2\. [Google - Codelabs](https://codelabs.developers.google.com/)
   - ### 5\. Road Map
       - 1\. [Vanilla JS](http://vanilla-js.com/)
-      - 2\. [jQuery](https://jquery.com/) (optional)
+      - 2\. [jQuery](https://jquery.com/) or [Sizzle JS](https://sizzlejs.com/) (optional)
       - 3\. [Node JS](https://nodejs.org/en/)
-      - 4\. [Facebook - React JS](https://reactjs.org/)
+      - 4\. [Facebook - React JS](https://reactjs.org/) or [Preact](https://preactjs.com/)
       - 5\. [Facebook - React Native](https://facebook.github.io/react-native/)
       - 6\. [Vue JS](https://vuejs.org/)
       - 7\. [Google - Angular](https://angular.io/)

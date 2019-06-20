@@ -2,9 +2,9 @@
 
 ## Table of Content
 01. [Introduction](#01-introduction) 
-    - History 
-    - Getting started 
-    - Road map
+    - 1\. History 
+    - 2\. Getting started 
+    - 3\. Road map
 02. [Objectives](#02-Objectives) 
     - a. Know
     - b. Understand
@@ -22,7 +22,6 @@
     - a. Anatomy
     - b. Comment
     - c. Debugging
-    - c. Style guide
 05. [Variable & Constant](#05-Variable-Constant) 
     - a. Declare
     - b. Scope
@@ -48,22 +47,14 @@
     - d. foreach
     - e. map
 10. [Function](#10-Function) 
-    - a. while
-    - b. do while
+    - a. Function
+    - b. Arrow Function
 11. [OOP](#11-OOP) 
     - a. Class
     - b. Object
-12. [Framework](#12-Framework) 
-13. [Better-Coder](#1-Better-Coder) 
-    - Readability
-    - Functionality
-    - Appearance
-    - Performance
-    - Security
-    - Accessibility
-14. [Project](#14-Project) 
-15. [Certification](#15-Certification) 
-16. [References](#16-References) 
+12. [Project](#12-Project) 
+13. [Certification](#13-Certification) 
+14. [References](#14-References) 
 
 ----
 
@@ -73,6 +64,11 @@
 ----
 
 ## 02. Objectives
+  - 1\. Know
+  - 2\. Understand
+  - 3\. Do
+  - 4\. [Certification](#Certification)
+
 [^ top](#table-of-content)
 
 ----
@@ -122,25 +118,27 @@
 
 ----
 
-## 12. Framework
+## 12. Project
 [^ top](#table-of-content)
 
 ----
 
-## 13. Better Coder
+## 13. Certification
 [^ top](#table-of-content)
 
 ----
 
-## 14. Project
-[^ top](#table-of-content)
+## 14. References
+  - 1\. Documentation
+      - 1\. [Mozilla - JavaScript](https://developer.mozilla.org/bm/docs/Web/JavaScript)
+      - 2\. [Google - Codelabs](https://codelabs.developers.google.com/)
+  - 2\. Style Guide
+      - 1\. [AirBnb - JavaScript Style Guide](https://github.com/airbnb/javascript)
+  - 3\. Playground
+      - 1\. [Google - Codelabs](https://codelabs.developers.google.com/)
+  - 4\. Framework
+      - 1\. [Twitter - Bootstrap](https://getbootstrap.com/)
+      - 2\. [Zurb - Foundation](http://foundation.zurb.com/)
+      - 3\. [Google - Material Design Lite](https://getmdl.io/)
 
-----
-
-## 15. Certification
-[^ top](#table-of-content)
-
-----
-
-## 16. References
 [^ top](#table-of-content)

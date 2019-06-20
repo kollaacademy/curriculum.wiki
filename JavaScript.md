@@ -151,11 +151,12 @@ in 1995
           |-- index.html
           |-- javascript.js
       ```
-    - 2\. Connect
+    - 2\. Call file CSS
       ```javascript
       <html>
         <head>
             <title>Latihan JavaScript</title>
+            <script src="script.js"></script>
         </head>
         <body>
             
@@ -171,12 +172,7 @@ in 1995
 ## 05. Syntax and Grammar
   - ### 1\. Statements
     ```javascript
-    let name = nama;
-
-    let luas = luasSegitiga(alas, tinggi) {
-      let hasil = alas * tinggi;
-      return hasil;
-    }
+    let name = nama;=
     ```
   - ### 2\. Keywords
   - ### 3\. Semicolon
@@ -337,8 +333,9 @@ in 1995
     let z = x % y;
     ```
   - ### 2\. Comparison
-    
-  - ### 3\. Arithmetics
+    ```javascript
+    alert( name = password); // true
+    ```
 
   - ### 4\. Logical
     ```javascript

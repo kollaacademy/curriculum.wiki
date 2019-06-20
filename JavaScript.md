@@ -23,10 +23,10 @@
     - b. Comment
     - c. Debugging
     - c. Style guide
-05. [Introduction](#05-Variable-Constant) 
+05. [Variable & Constant](#05-Variable-Constant) 
     - a. Declare
     - b. Scope
-06. [Introduction](#06-Data-Types) 
+06. [Data Types](#06-Data-Types) 
     - a. Primitive 
     - b. Non Primitive  
         - i. Array  
@@ -82,65 +82,65 @@
 
 ----
 
-## 05. Syntax & Grammar
+## 04. Syntax & Grammar
 [^ top](#table-of-content)
 
 ----
 
-## 06. Variable & Constant
+## 05. Variable & Constant
 [^ top](#table-of-content)
 
 ----
 
-## 07. Data Types
+## 06. Data Types
 [^ top](#table-of-content)
 
 ----
 
-## 08. Operator
+## 07. Operator
 [^ top](#table-of-content)
 
 ----
 
-## 09. Conditional
+## 08. Conditional
 [^ top](#table-of-content)
 
 ----
 
-## 10. Loop
+## 09. Loop
 [^ top](#table-of-content)
 
 ----
 
-## 11. Function
+## 10. Function
 [^ top](#table-of-content)
 
 ----
 
-## 12. OOP
+## 11. OOP
 [^ top](#table-of-content)
 
 ----
 
-## 13. Framework
+## 12. Framework
 [^ top](#table-of-content)
 
 ----
 
-## 14. Better Coder
+## 13. Better Coder
 [^ top](#table-of-content)
 
 ----
 
-## 15. Project
+## 14. Project
 [^ top](#table-of-content)
 
 ----
 
-## 16. Certification
+## 15. Certification
 [^ top](#table-of-content)
 
 ----
 
-## 17. References
+## 16. References
 [^ top](#table-of-content)

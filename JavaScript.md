@@ -18,7 +18,7 @@
         * a. Text Editor
         * b. Browser
         * c. Developer Tools
-04. [Syntax and Grammar](#Syntax-and-Grammar) 
+04. [Syntax and Grammar](#04-Syntax-and-Grammar) 
     - a. Anatomy
     - b. Comment
     - c. Debugging
@@ -97,12 +97,12 @@
 
 ----
 
-## 04. Syntax & Grammar
+## 04. Syntax and Grammar
 [^ top](#table-of-content)
 
 ----
 
-## 05. Variable & Constant
+## 05. Variable and Constant
 [^ top](#table-of-content)
 
 ----

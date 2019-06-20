@@ -74,6 +74,18 @@
 ----
 
 ## 03. Requirements
+  - ### 1\. Browser
+    - 1\. [Google - Chrome](https://www.google.com/chrome/)
+    - 2\. [Mozilla - Firefox](https://www.google.com/chrome/)
+    - 3\. [Opera](https://www.opera.com/)
+  - ### 2\. Text Editor
+    - 1\. [GitHub - Atom](https://atom.io/)
+    - 2\. [Adobe - Brackets](http://brackets.io/)
+    - 3\. [Sublime Text](https://www.sublimetext.com/)
+    - 4\. [Microsoft - Visual Studio Code](https://code.visualstudio.com/)
+  - ### 3\. Text Editor Online
+    - 1\. [Coder](https://coder.com/)
+
 [^ top](#table-of-content)
 
 ----
@@ -126,7 +138,22 @@
 
 ----
 
-## 13. Certification
+## 13. Course and Certification
+  - ### 1\. Free
+      - 1\. [FreeCodeCamp](https://www.freecodecamp.org/)
+      - 2\. [SoloLearn - JavaScript](https://www.sololearn.com/Course/JavaScript/)
+
+  - ### 2\. Freemium (Free and Paid)
+    - 1\. [Google - Certification](https://developers.google.com/training/certification/)
+    - 2\. [Code Academy - JavaScript](https://www.codecademy.com/catalog/language/javascript)
+    - 3\. [Coursera - JavaScript](https://www.coursera.org/courses?query=javascript&)
+    - 3\. [edX - JavaScript](https://www.edx.org/course?search_query=javascript)
+    - 4\. [Udacity - JavaScript](https://www.udacity.com/courses/all?keyword=javascript)
+    - 5\. [Udemy - JavaScript](https://www.udemy.com/courses/search/?src=ukw&q=javascript)
+
+  - ### 3\. Paid
+    - 1\. [LinkedIn - JavaScript](https://www.linkedin.com/learning/search?keywords=javascript)
+
 [^ top](#table-of-content)
 
 ----
@@ -145,7 +172,8 @@
     - 1\. active
     - 2\. 
   - ### 4\. Playground
-      - 1\. [Google - Codelabs](https://codelabs.developers.google.com/)
+      - 1\. [CodePen - JavaScript](https://codepen.io/tag/javascript/)
+      - 2\. [Google - Codelabs](https://codelabs.developers.google.com/)
   - ### 5\. Framework
       - 1\. [Twitter - Bootstrap](https://getbootstrap.com/)
       - 2\. [Zurb - Foundation](http://foundation.zurb.com/)

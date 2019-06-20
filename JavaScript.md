@@ -1,7 +1,7 @@
 # JavaScript
 
 ## Table of Content
-01. [Introduction](#01-introduction) 
+01. [Introduction](#01-Introduction) 
     - 1\. History 
     - 2\. Getting started 
     - 3\. Road map
@@ -18,11 +18,11 @@
         * a. Text Editor
         * b. Browser
         * c. Developer Tools
-04. [Syntax & Grammar](#04-Syntax-Grammar) 
+04. [Syntax and Grammar](#04-Syntax-and-Grammar) 
     - a. Anatomy
     - b. Comment
     - c. Debugging
-05. [Variable & Constant](#05-Variable-Constant) 
+05. [Variable and Constant](#05-Variable-and-Constant) 
     - a. Declare
     - b. Scope
 06. [Data Types](#06-Data-Types) 
@@ -53,7 +53,7 @@
     - a. Class
     - b. Object
 12. [Projects](#12-Projects) 
-13. [Certifications](#13-Certifications) 
+13. [Courses and Certifications](#13-courses-and-certifications) 
 14. [References](#14-References) 
 
 ----
@@ -79,12 +79,19 @@
     - 2\. [Mozilla - Firefox](https://www.google.com/chrome/)
     - 3\. [Opera](https://www.opera.com/)
   - ### 2\. Text Editors
-    - 1\. [GitHub - Atom](https://atom.io/)
-    - 2\. [Adobe - Brackets](http://brackets.io/)
-    - 3\. [Sublime Text](https://www.sublimetext.com/)
-    - 4\. [Microsoft - Visual Studio Code](https://code.visualstudio.com/)
+    - 1\. [Adobe - Brackets](http://brackets.io/)
+    - 2\. [GitHub - Atom](https://atom.io/)
+    - 3\. [Microsoft - Visual Studio Code](https://code.visualstudio.com/)
+    - 4\. [Sublime Text](https://www.sublimetext.com/)
   - ### 3\. Text Editors Online
     - 1\. [Coder](https://coder.com/)
+    - 2\. [CodeSandBox](https://codesandbox.io/)
+    - 3\. [LiveWeave](https://liveweave.com/)
+    - 4\. [StackBlitz](https://stackblitz.com/)
+    - 5\. [Mozilla - Thimble](https://thimble.mozilla.org/en-US/)
+    
+  - ### 4\. IDE
+    - 1\. [JetBrains - WebStorm](http://www.jetbrains.com/webstorm/)
 
 [^ top](#table-of-content)
 
@@ -153,6 +160,7 @@
 
   - ### 3\. Paid
     - 1\. [LinkedIn - JavaScript](https://www.linkedin.com/learning/search?keywords=javascript)
+    - 2\. [Microsoft - MCSA](https://www.microsoft.com/en-us/learning/mcsa-web-applications-certification.aspx)
 
 [^ top](#table-of-content)
 
@@ -160,8 +168,10 @@
 
 ## 14. References
   - ### 1\. Documentations
-      - 1\. [Mozilla - JavaScript](https://developer.mozilla.org/bm/docs/Web/JavaScript)
-      - 2\. [Google - Codelabs](https://codelabs.developers.google.com/)
+      - 1\. [DevDocs - JavaScript](https://devdocs.io/javascript/)
+      - 2\. [Mozilla - JavaScript](https://developer.mozilla.org/bm/docs/Web/JavaScript)
+      - 3\. [JavaScript.info](http://javascript.info/)
+      - 4\. [W3Schools - JavaScript](https://www.w3schools.com/js/)
   - ### 2\. Style Guides
       - 1\. [AirBnb - JavaScript Style Guide](https://github.com/airbnb/javascript)
       - 2\. [Google - JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)

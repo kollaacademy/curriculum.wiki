@@ -6,10 +6,10 @@
     - 2\. Summary
     - 3\. Survey
 02. [Objectives](#02-Objectives) 
-    - 1\. Know
-    - 2\. Understand
-    - 3\. Do
-    - 4\. Certification
+    - **1\. Know**  JavaScript
+    - **2\. Understand**  JavaScript
+    - **3\. Do** JavaScript
+    - **4\. Certification** JavaScript
 03. [Requirements](#03-Requirements) 
     - 1\. Prerequisites
     - 2\. Tools
@@ -26,7 +26,7 @@
 07. [Data Types](#07-Data-Types) 
     - 1\. Primitive 
     - 2\. Non Primitive
-    - c. Conversion
+    - 3\. Conversion
 08. [Operators](#08-Operators) 
     - 1\. Arithmetic
     - 2\. Comparisons
@@ -104,31 +104,179 @@
 ----
 
 ## 04. Getting Started
+  - ### 1\. JavaScript File
+    - 1\. Create folder ```javascript/```
+    - 2\. Create file ```javascript.js```
+    - 3\. Type these codes inside the file:
+      ```
+        /* Test */
+        
+      ```
+  - ### 2\. HTML Integration
+  - ### 3\. Debugging
+
 [^ top](#Getting-Started)
 
 ----
 
 ## 05. Syntax and Grammar
+  - ### 1\. Statements
+    ```javascript
+    let name = nama;
+
+    let luas = luasSegitiga(alas, tinggi) {
+      let hasil = alas * tinggi;
+      return hasil;
+    }
+    ```
+  - ### 2\. Semicolon
+    ```javascript
+    // With semicolon
+    let name = nama
+
+    // Without semicolon work as well
+    let name = nama;
+    ```
+  - ### 3\. Comment
+    ```javascript
+    // This is one line comment
+    let name = nama;
+
+    /*
+    These are multi lines comment
+    These are multi lines comment
+    */
+    let name = nama;
+
+    /* 
+    Comment can help us to deactivate the code
+    let name = nama;
+    let email;
+    */  
+    ```
 [^ top](#table-of-content)
 
 ----
 
 ## 06. Variable and Constant
+  - ### 1\. Declaration
+    ```javascript
+    let username;
+    let password;
+    ```
+
+  - ### 2\. Assignment
+    ```javascript
+    let alas = 100;
+    let tinggi = 200;
+
+    const phi = 3.14;
+    const version = 1.0;
+    ```
+  - ### 3\. Scope
+    ```javascript
+    let count = 0;
+
+    if (count !== 0) {
+      count = 
+    }
+
+    print(count);
+    ```
+
 [^ top](#table-of-content)
 
 ----
 
 ## 07. Data Types
+  - ### 1\. Number
+    ```javascript
+    // The number type represents integer
+    let age = 24;
+
+    // The number type represents floating numbers
+    let temperature = 28.5;
+    ```
+  - ### 2\. String
+    ```javascript
+    // A string is surrounded by single quotes
+    let name = 'Vin Diesel';
+
+    // A string is surrounded by double quotes
+    let alias = "Mat Solar";
+    ```
+  - ### 3\. Boolean
+  - ### 4\. Null
+  - ### 5\. Undefined
+  - ### 6\. Object
+  - ### 7\. Symbol
+  - ### 8\. Typeof
+    ```javascript
+    // typeof supports without parentheses
+    typeof undefined // "undefined"
+    typeof 124       // "number"
+    typeof true      // "boolean"
+    typeof "true"    // "string"
+
+    // typeof also supports with parentheses
+    typeof(undefined) // "undefined"
+    typeof(124)       // "number"
+    typeof(true)      // "boolean"
+    typeof("true")    // "string"
+    ```
 [^ top](#table-of-content)
 
 ----
 
 ## 08. Operators
+  - 
+
 [^ top](#table-of-content)
 
 ----
 
 ## 09. Conditional
+  - ### 1\. if
+    ```javascript
+    /* Test */
+    let = name;
+    let = email;
+
+    if (name !== nama) {
+      console.log("Correct");
+    }
+    ```
+  - ### 2\. if else
+    ```javascript
+    /* Test */
+    let = name;
+    let = email;
+
+    if (name !== nama) {
+      console.log("Correct");
+    }
+    ```
+  - ### 3\. if else if
+    ```javascript
+    /* Test */
+    let = name;
+    let = email;
+
+    if (name !== nama) {
+      console.log("Correct");
+    }
+    ```
+  - ### 4\. switch
+    ```javascript
+    /* Test */
+    let = name;
+    let = email;
+
+    if (name !== nama) {
+      console.log("Correct");
+    }
+    ```
+
 [^ top](#table-of-content)
 
 ----

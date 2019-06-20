@@ -16,51 +16,51 @@
 04. [Getting started](#04-Getting-Started)
     - 1\. Create JavaScript File
     - 2\. Integrate inside HTML 
+    - 3\. Commenting
+    - 4\. Debugging
 05. [Syntax and Grammar](#05-Syntax-and-Grammar) 
     - 1\. Anatomy
-    - 2\. Comment
-    - 3\. Debugging
-05. [Variable and Constant](#05-Variable-and-Constant) 
+06. [Variable and Constant](#06-Variable-and-Constant) 
     - 1\. Declare
     - 2\. Scope
-06. [Data Types](#06-Data-Types) 
+07. [Data Types](#07-Data-Types) 
     - 1\. Primitive 
     - 2\. Non Primitive
     - c. Conversion
-07. [Operators](#07-Operators) 
+08. [Operators](#08-Operators) 
     - 1\. Arithmetic
     - 2\. Comparisons
     - 3\. Logical
-08. [Conditional](#08-Conditional) 
+09. [Conditional](#09-Conditional) 
     - 1\. if
     - 2\. if else
     - 3\. if else if
     - 4\. switch
-09. [Loops](#09-Loops) 
+10. [Loops](#10-Loops) 
     - 1\. while
     - 2\. do while
     - 3\. for
     - 4\. foreach
     - 5\. map
-10. [Functions](#10-Functions) 
+11. [Functions](#11-Functions) 
     - 1\. Function
     - 2\. Arrow Function
-11. [OOP](#11-OOP) 
+12. [OOP](#12-OOP) 
     - 1\. Class
     - 2\. Object
-12. [Projects](#12-Projects) 
-13. [Courses and Certifications](#13-courses-and-certifications) 
-14. [References](#14-References) 
+13. [Projects](#13-Projects) 
+14. [Courses and Certifications](#14-courses-and-certifications) 
+15. [References](#15-References) 
 
 ----
 
 ## 01. Introduction
-  - 1\. Summary
+  - ### 1\. Summary
       - 1\. Full integration with HTML/CSS
       - 2\. Light and Fast
       - 3\. Cross Platform
       - 4\. Fullstack: Front-end and Back-end
-  - 2\. Survey
+  - ### 2\. Survey
       - 1\. [IEEE - The Top Programming Languages 2018](https://spectrum.ieee.org/ns/IEEE_TPL_2018/index/2018/1/1/1/1/1/50/1/50/1/50/1/30/1/30/1/30/1/20/1/20/1/5/1/5/1/20/1/100/)
       - 2\. [Tiobe Index - June 2019](https://www.tiobe.com/tiobe-index/)
       - 3\. [StackOverFlow - Survey 2019](https://insights.stackoverflow.com/survey/2019)
@@ -70,10 +70,10 @@
 ----
 
 ## 02. Objectives
-  - 1\. Know
-  - 2\. Understand
-  - 3\. Do
-  - 4\. [Certification](#Certification)
+  - 1\. Know JavaScript
+  - 2\. Understand JavaScript
+  - 3\. Do JavaScript
+  - 4\. [Certification  JavaScript](#Certification)
 
 [^ top](#table-of-content)
 
@@ -103,42 +103,47 @@
 
 ----
 
-## 04. Syntax and Grammar
+## 04. Getting Started
+[^ top](#Getting-Started)
+
+----
+
+## 05. Syntax and Grammar
 [^ top](#table-of-content)
 
 ----
 
-## 05. Variable and Constant
+## 06. Variable and Constant
 [^ top](#table-of-content)
 
 ----
 
-## 06. Data Types
+## 07. Data Types
 [^ top](#table-of-content)
 
 ----
 
-## 07. Operators
+## 08. Operators
 [^ top](#table-of-content)
 
 ----
 
-## 08. Conditional
+## 09. Conditional
 [^ top](#table-of-content)
 
 ----
 
-## 09. Loops
+## 10. Loops
 [^ top](#table-of-content)
 
 ----
 
-## 10. Functions
+## 11. Functions
 [^ top](#table-of-content)
 
 ----
 
-## 11. OOP
+## 12. OOP
   - ### 1\. Class
   - ### 2\. Object
   
@@ -146,12 +151,12 @@
 
 ----
 
-## 12. Projects
+## 13. Projects
 [^ top](#table-of-content)
 
 ----
 
-## 13. Courses and Certifications
+## 14. Courses and Certifications
   - ### 1\. Free
       - 1\. [FreeCodeCamp](https://www.freecodecamp.org/)
       - 2\. [SoloLearn - JavaScript](https://www.sololearn.com/Course/JavaScript/)
@@ -172,7 +177,7 @@
 
 ----
 
-## 14. References
+## 15. References
   - ### 1\. Documentations
       - 1\. [DevDocs - JavaScript](https://devdocs.io/javascript/)
       - 2\. [Mozilla - JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)

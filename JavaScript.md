@@ -18,7 +18,7 @@
         * a. Text Editor
         * b. Browser
         * c. Developer Tools
-04. [Syntax and Grammar](#04-Syntax-and-Grammar) 
+04. [Syntax and Grammar](#Syntax-and-Grammar) 
     - a. Anatomy
     - b. Comment
     - c. Debugging

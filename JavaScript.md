@@ -446,20 +446,20 @@ in 1995
 ----
 
 ## 11. Functions
-  ```javascript
-  function showMessage(name) {
-    document.write("Hello " + name);
-  }
-  showMessage("Yudi");
+    ```javascript
+    function showMessage(name) {
+      document.write("Hello " + name);
+    }
+    showMessage("Yudi");
 
-  function hitungLuasSegitiga(alas, tinggi) {
-    let luas = alas * tinggi / 2;
-    document.write("Luas dengan alas " + alas);
-    document.write("dan tinggi " + tinggi);
-    document.write(luas);
-  }
-  hitungLuasSegitiga(10, 20)
-  ```
+    function hitungLuasSegitiga(alas, tinggi) {
+      let luas = alas * tinggi / 2;
+      document.write("Luas dengan alas " + alas);
+      document.write("dan tinggi " + tinggi);
+      document.write(luas);
+    }
+    hitungLuasSegitiga(10, 20)
+    ```
 [^ top](#table-of-content)
 
 ----

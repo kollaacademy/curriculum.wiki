@@ -374,15 +374,7 @@ in 1995
       alert( "That's correct!" );
       alert( "You're so smart!" );
     }
-    ```
-    ### 2\. if else
-    ```javascript
-    if (year == 2015) {
-      alert( 'You guessed it right!' );
-    } else {
-      alert( 'How can you be so wrong?' ); // any value except 2015
-    }
-    ```
+    
   - ### 2\. if else
     ```javascript
     if (hour < 18) {
@@ -397,18 +389,7 @@ in 1995
     var voteable = (age < 18) ? "Too young":"Old enough";
     ```
   - ### 4\. if else if
-    ```javascript
-    let = name;
-    let = email;
-
-    if (name !== nama) {
-      console.log("Correct");
-    }
-    ```
-  - ### 4\. switch
-    ```javascript
-      
-    ```
+  - ### 5\. switch
 
 [^ top](#table-of-content)
 
@@ -439,19 +420,22 @@ in 1995
     ```
   - ### 4\. Foreach
   - ### 5\. Map
-    ```
 
 [^ top](#table-of-content)
 
 ----
 
 ## 11. Functions
-    ```javascript
+
+  ```javascript
+
+    // Function Menampilkan Pesan
     function showMessage(name) {
       document.write("Hello " + name);
     }
     showMessage("Yudi");
 
+    // Function Menghitung Luas Segitiga
     function hitungLuasSegitiga(alas, tinggi) {
       let luas = alas * tinggi / 2;
       document.write("Luas dengan alas " + alas);
@@ -459,7 +443,8 @@ in 1995
       document.write(luas);
     }
     hitungLuasSegitiga(10, 20)
-    ```
+  ```
+
 [^ top](#table-of-content)
 
 ----
@@ -473,6 +458,10 @@ in 1995
 ----
 
 ## 13. Projects
+  - ### 1\. JavaScript 30 Days         
+      - 1\. [Video](https://javascript30.com/)
+      - 2\. [GitHub](https://github.com/wesbos/JavaScript30) 
+
 [^ top](#table-of-content)
 
 ----
@@ -535,5 +524,4 @@ in 1995
       - 1\. [CodePen - JavaScript](https://codepen.io/tag/javascript/)
       - 2\. [Google - Codelabs](https://codelabs.developers.google.com/)
   
-
 [^ top](#table-of-content)

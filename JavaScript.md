@@ -141,7 +141,8 @@ in 1995
         let minute = 30;
 
         if (hour == 12 && minute == 30) {
-          alert( 'The time is 12:30' );
+          let result = "The time is 12:30";
+          console.log(result);
         }  
       ```
   - ### 2\. HTML Integration
@@ -149,13 +150,14 @@ in 1995
       ```
       |-- latihan  
           |-- index.html
-          |-- javascript.js
+          |-- script.js
       ```
-    - 2\. Call file CSS
-      ```javascript
+    - 2\. Call the JavaScript file
+      ```html
       <html>
         <head>
             <title>Latihan JavaScript</title>
+            <!-- Call the JavaScript file -->
             <script src="script.js"></script>
         </head>
         <body>
@@ -164,6 +166,7 @@ in 1995
       </html>
       ```
   - ### 3\. Debugging
+    - 1\. Browser Developer Console (F12)
 
 [^ top](#Getting-Started)
 
@@ -175,13 +178,14 @@ in 1995
     let name = nama;
     ```
   - ### 2\. Keywords
+    - 1\. [WebPlatform - JavaScript Reserved Keywords](https://webplatform.github.io/docs/javascript/reserved_words/)
   - ### 3\. Semicolon
     ```javascript
-    // With semicolon
-    let name = nama
+    // It works with semicolon
+    let firstName = namaAwal;
 
-    // Without semicolon work as well
-    let name = nama;
+    // It works without semicolon as well
+    let lastName = namaBelakang
     ```
   - ### 4\. Comment
     ```javascript
@@ -189,15 +193,15 @@ in 1995
     let name = nama;
 
     /*
-    These are multi lines comment
-    These are multi lines comment
+    These are multi-line comment
+    These are multi-line comment
     */
-    let name = nama;
+    let email = email;
 
     /* 
     Comment can help us to deactivate the code
     let name = nama;
-    let email;
+    let email = email;
     */  
     ```
 [^ top](#table-of-content)
@@ -227,7 +231,7 @@ in 1995
       count = 10; 
     }
 
-    print(count);
+    console.log(count);
     ```
 
 [^ top](#table-of-content)
@@ -259,6 +263,7 @@ in 1995
   - ### 5\. Undefined
     ```javascript
     let motor;
+    console.log(motor); // "undefined"
     ```
   - ### 6\. Object
     ```javascript

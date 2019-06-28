@@ -17,16 +17,17 @@
     - 1\. Create JavaScript File
     - 2\. Integrate inside HTML 
     - 3\. Commenting
-    - 4\. Debugging
-05. [Syntax and Grammar](#05-Syntax-and-Grammar)
+    - 4\. Console
+05. [Debugging](#05-Debugging)
+06. [Syntax and Grammar](#06-Syntax-and-Grammar)
     - 1\. Statements
     - 2\. Semicolons
     - 3\. Comments
-06. [Variable and Constant](#06-Variable-and-Constant) 
+07. [Variable and Constant](#07-Variable-and-Constant) 
     - 1\. Declaration
     - 2\. Assignment
     - 3\. Scope
-07. [Data Types](#07-Data-Types) 
+08. [Data Types](#08-Data-Types) 
     - 1\. Number 
     - 2\. String
     - 3\. Boolean
@@ -36,35 +37,35 @@
     - 7\. Symbol
     - 8\. Typeof
     - 9\. Conversion
-08. [Operators](#08-Operators) 
+09. [Operators](#09-Operators) 
     - 1\. Arithmetic
     - 2\. Comparisons
     - 3\. Logical
-09. [Conditional](#09-Conditional) 
+10. [Conditional](#10-Conditional) 
     - 1\. if
     - 2\. if else
     - 3\. if else if
     - 4\. ternary
     - 5\. switch
-10. [Loops](#10-Loops) 
+11. [Loops](#11-Loops) 
     - 1\. while
     - 2\. do while
     - 3\. for
     - 4\. foreach
     - 5\. map
-11. [Functions](#11-Functions) 
+12. [Functions](#12-Functions) 
     - 1\. Function
     - 2\. Arrow Function
-12. [OOP](#12-OOP) 
+13. [OOP](#13-OOP) 
     - 1\. Class
     - 2\. Object
-13. [Projects](#13-Projects) 
-14. [Courses and Certifications](#14-courses-and-certifications) 
+14. [Projects](#14-Projects) 
+15. [Courses and Certifications](#15-courses-and-certifications) 
     - 1\. Free
     - 2\. Freemium (Free and Paid)
     - 3\. Paid
-15. [Road Map](#15-Road-Map) 
-16. [References](#16-References) 
+16. [Road Map](#16-Road-Map) 
+17. [References](#17-References) 
     - 1\. Documentations
     - 2\. Style Guides
     - 3\. Ebooks
@@ -74,9 +75,8 @@
 
 ## 01. Introduction
   - ### 1\. History
-    - 1\. Beginnings at Netscape
-in 1995
-    - 2\. First time called LiveScript
+    - 1\. Created by Brendan Eich in 1995, when he was working at Netscape Navigator
+    - 2\. Originally called LiveScript, but changed to JavaScript as a marketing decision along the popularity Java at the time
     - 3\. A high-level programming language
     - 4\. Very different from Java
   - ### 2\. Summary
@@ -97,7 +97,7 @@ in 1995
   - 1\. **Know** JavaScript
   - 2\. **Understand** JavaScript
   - 3\. **Do** JavaScript
-  - 4\. [**Certification  JavaScript**](#Certification)
+  - 4\. **Certification** JavaScript
 
 [^ top](#table-of-content)
 
@@ -113,15 +113,15 @@ in 1995
     - 2\. [GitHub - Atom](https://atom.io/)
     - 3\. [Microsoft - Visual Studio Code](https://code.visualstudio.com/)
     - 4\. [Sublime Text](https://www.sublimetext.com/)
-  - ### 3\. Text Editors Online
+  - ### 3\. Text Editors Online (optional)
     - 1\. [Coder](https://coder.com/)
     - 2\. [CodeSandBox](https://codesandbox.io/)
     - 3\. [LiveWeave](https://liveweave.com/)
     - 4\. [StackBlitz](https://stackblitz.com/)
     - 5\. [Mozilla - Thimble](https://thimble.mozilla.org/en-US/)
     
-  - ### 4\. IDE
-    - 1\. [JetBrains - WebStorm](http://www.jetbrains.com/webstorm/)
+  - ### 4\. Browser Developer Tools
+    - JavaScript Console
 
 [^ top](#table-of-content)
 
@@ -165,10 +165,29 @@ in 1995
         </body>
       </html>
       ```
-  - ### 3\. Debugging
+  - ### 3\. JavaScript Console
     - 1\. Browser Developer Console (F12)
 
+  - ### 4\. Exercises
+    - 1\. Create 
+
 [^ top](#Getting-Started)
+
+----
+
+## 05. Debugging
+  - ### 1\. Google Chrome
+    - Untuk memunculkan `Console`, pilih salah satu cara berikut:
+      - Tekan tombol keyboard `F12` atau `Fn + F12`.
+      - Klik kanan di elemen mana pun, pilih `Inspect`, lalu pilih `Console`.
+      - [Mac] Tekan tombol keyboard bersamaan `Command + Option + i`.
+      - [Linux dan Windows] Tekan tombol keyboard bersamaan `Ctrl + Shift + i`.
+    - Referensi: [Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/)
+  - ### 1\. Mozilla Firefox
+    - 
+    - Referensi: [Firefox DevTools](https://developer.mozilla.org/en-US/docs/Tools)
+  - ### 1\. Google Chrome
+  - ### 1\. Google Chrome
 
 ----
 

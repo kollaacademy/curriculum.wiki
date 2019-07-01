@@ -117,8 +117,9 @@
     - 1\. [Coder](https://coder.com/)
     - 2\. [CodeSandBox](https://codesandbox.io/)
     - 3\. [LiveWeave](https://liveweave.com/)
-    - 4\. [StackBlitz](https://stackblitz.com/)
-    - 5\. [Mozilla - Thimble](https://thimble.mozilla.org/en-US/)
+    - 4\. [Repl](https://repl.it/)
+    - 5\. [StackBlitz](https://stackblitz.com/)
+    - 6\. [Mozilla - Thimble](https://thimble.mozilla.org/en-US/)
     
   - ### 4\. Browser Developer Tools
     - JavaScript Console
@@ -171,27 +172,29 @@
   - ### 4\. Exercises
     - 1\. Create 
 
-[^ top](#Getting-Started)
+[^ top](#table-of-content)
 
 ----
 
 ## 05. Debugging
-  - ### 1\. Google Chrome
-    - Untuk memunculkan `Console`, pilih salah satu cara berikut:
-      - Tekan tombol keyboard `F12` atau `Fn + F12`.
-      - Klik kanan di elemen mana pun, pilih `Inspect`, lalu pilih `Console`.
-      - [Mac] Tekan tombol keyboard bersamaan `Command + Option + i`.
-      - [Linux dan Windows] Tekan tombol keyboard bersamaan `Ctrl + Shift + i`.
-    - Referensi: [Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/)
-  - ### 1\. Mozilla Firefox
-    - 
-    - Referensi: [Firefox DevTools](https://developer.mozilla.org/en-US/docs/Tools)
-  - ### 1\. Google Chrome
-  - ### 1\. Google Chrome
+  - ### JavaScript Console  
+    Berlaku untuk hampir semua browser, untuk memunculkan `Console`, pilih salah satu cara berikut:
+      - #### Tekan tombol keyboard `F12` atau `Fn + F12`.
+      - #### Klik kanan di elemen mana pun, pilih `Inspect`, lalu pilih `Console`.
+      - #### [Mac] Tekan tombol keyboard bersamaan `Command + Option + i`.
+      - #### [Linux dan Windows] Tekan tombol keyboard bersamaan `Ctrl + Shift + i`.
+  - ### Referensi
+      - [Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/)
+      - [Firefox DevTools](https://developer.mozilla.org/en-US/docs/Tools)
+      - [Microsoft - DevTools](https://docs.microsoft.com/en-us/microsoft-edge/devtools-guide)
+  - ### Exercises
+    - 1\. Create
+
+[^ top](#table-of-content)
 
 ----
 
-## 05. Syntax and Grammar
+## 06. Syntax and Grammar
   - ### 1\. Statements
     ```javascript
     let name = nama;
@@ -223,11 +226,14 @@
     let email = email;
     */  
     ```
+  - ### Exercises
+    - 1\. Create
+
 [^ top](#table-of-content)
 
 ----
 
-## 06. Variable and Constant
+## 07. Variable and Constant
   - ### 1\. Declaration
     ```javascript
     let username;
@@ -253,11 +259,15 @@
     console.log(count);
     ```
 
+  - ### Exercises
+    - 1\. Create
+    
+
 [^ top](#table-of-content)
 
 ----
 
-## 07. Data Types
+## 08. Data Types
   - ### 1\. Number
     ```javascript
     // The number type represents integer and floating numbers
@@ -323,12 +333,15 @@
     let angka = Boolean(angka); // to number
     console.log(typeof angka);  // "boolean"
     ```
+- ### Exercises
+    - 1\. Buatlah Otentitfikasi
+    
 
 [^ top](#table-of-content)
 
 ----
 
-## 08. Operators
+## 09. Operators
   - ### 1\. Arithmetics
     ```javascript
     // Addition
@@ -382,11 +395,15 @@
     alert( !0 ); // true
     ```
 
+  - ### Exercises
+      - 1\. Create
+    
+
 [^ top](#table-of-content)
 
 ----
 
-## 09. Conditional
+## 10. Conditional
   - ### 1\. if
     ```javascript
     if (year == 2015) {
@@ -409,12 +426,15 @@
     ```
   - ### 4\. if else if
   - ### 5\. switch
+  - ### Exercises
+    - 1\. Create
+    
 
 [^ top](#table-of-content)
 
 ----
 
-## 10. Loops
+## 11. Loops
   - ### 1\. While
     ```javascript
     let i = 0;
@@ -439,15 +459,17 @@
     ```
   - ### 4\. Foreach
   - ### 5\. Map
+  - ### Exercises
+    - 1\. Create
+    
 
 [^ top](#table-of-content)
 
 ----
 
-## 11. Functions
+## 12. Functions
 
   ```javascript
-
     // Function Menampilkan Pesan
     function showMessage(name) {
       document.write("Hello " + name);
@@ -463,29 +485,33 @@
     }
     hitungLuasSegitiga(10, 20)
   ```
+  - ### Exercises
+    - 1\. Create
+    
 
 [^ top](#table-of-content)
 
 ----
 
-## 12. OOP
+## 13. OOP
   - ### 1\. Class
   - ### 2\. Object
-  
+  - ### 3\. Exercises  
+
 [^ top](#table-of-content)
 
 ----
 
-## 13. Projects
+## 14. Projects
   - ### 1\. JavaScript 30 Days         
       - 1\. [Video](https://javascript30.com/)
-      - 2\. [GitHub](https://github.com/wesbos/JavaScript30) 
+      - 2\. [GitHub](https://github.com/wesbos/JavaScript30)
 
 [^ top](#table-of-content)
 
 ----
 
-## 14. Courses and Certifications
+## 15. Courses and Certifications
   - ### 1\. Free
       - 1\. [FreeCodeCamp](https://www.freecodecamp.org/)
       - 2\. [SoloLearn - JavaScript](https://www.sololearn.com/Course/JavaScript/)
@@ -506,7 +532,7 @@
 
 ----
 
-## 15. Road Map
+## 16. Road Map
   - 1\. [Vanilla JS](http://vanilla-js.com/)
   - 2\. [jQuery](https://jquery.com/) or [Sizzle JS](https://sizzlejs.com/) (optional)
   - 3\. [AJAX](https://developer.mozilla.org/en-US/docs/Web/Guide/AJAX)
@@ -524,7 +550,7 @@
 
 ----
 
-## 16. References
+## 17. References
   - ### 1\. Documentations
       - 1\. [DevDocs - JavaScript](https://devdocs.io/javascript/)
       - 2\. [Mozilla - JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
@@ -543,4 +569,5 @@
       - 1\. [CodePen - JavaScript](https://codepen.io/tag/javascript/)
       - 2\. [Google - Codelabs](https://codelabs.developers.google.com/)
   
+
 [^ top](#table-of-content)
